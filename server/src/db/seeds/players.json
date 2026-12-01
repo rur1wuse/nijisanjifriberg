@@ -18863,5 +18863,43 @@
       "normal"
     ],
     "is_enabled": true
+  },
+  {
+    "nickname": "リュール・ファクトゥール",
+    "region": "jp",
+    "name_zh": "琉尔・法克图尔",
+    "gender": "男",
+    "debut_date": "2026-11-27",
+    "height_cm": "175cm",
+    "age_text": "25歳",
+    "race": "人类",
+    "collab_groups": [
+      {
+        "name": "FAC2RS(ファクトゥールズ)"
+      }
+    ],
+    "difficulties": [
+      "normal"
+    ],
+    "is_enabled": true
+  },
+  {
+    "nickname": "ロビュスト・ファクトゥール",
+    "region": "jp",
+    "name_zh": "洛比斯特・法克图尔",
+    "gender": "男",
+    "debut_date": "2026-11-27",
+    "height_cm": "175cm",
+    "age_text": "25歳",
+    "race": "人类",
+    "collab_groups": [
+      {
+        "name": "FAC2RS(ファクトゥールズ)"
+      }
+    ],
+    "difficulties": [
+      "normal"
+    ],
+    "is_enabled": true
   }
 ]
