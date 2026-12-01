@@ -175,6 +175,8 @@ const AVATAR_BY_NICKNAME: Record<string, string> = {
   'ぽめろ・ぱんち': 'pomelo-punch',
   '神永タイガ': 'taiga-kaminaga',
   '山田龍一郎': 'ryuichiro-yamada',
+  'リュール・ファクトゥール': 'lueur-facteur',
+  'ロビュスト・ファクトゥール': 'robuste-facteur',
 };
 
 export function avatarUrlFor(nickname: string | null | undefined): string | null {
