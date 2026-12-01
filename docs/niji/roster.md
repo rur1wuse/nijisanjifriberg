@@ -1,6 +1,6 @@
 # JP 成员名单（メンバーデータ一覧）
 
-共 172 人。
+共 174 人。
 
 | # | 名字 | wiki 页面 |
 |---:|---|---|
@@ -176,3 +176,5 @@
 | 170 | ぽめろ・ぱんち | https://wikiwiki.jp/nijisanji/%E3%81%BD%E3%82%81%E3%82%8D%E3%83%BB%E3%81%B1%E3%82%93%E3%81%A1 |
 | 171 | 神永タイガ | https://wikiwiki.jp/nijisanji/%E7%A5%9E%E6%B0%B8%E3%82%BF%E3%82%A4%E3%82%AC |
 | 172 | 山田龍一郎 | https://wikiwiki.jp/nijisanji/%E5%B1%B1%E7%94%B0%E9%BE%8D%E4%B8%80%E9%83%8E |
+| 173 | リュール・ファクトゥール | https://wikiwiki.jp/nijisanji/%E3%83%AA%E3%83%A5%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%82%A5%E3%83%BC%E3%83%AB |
+| 174 | ロビュスト・ファクトゥール | https://wikiwiki.jp/nijisanji/%E3%83%AD%E3%83%93%E3%83%A5%E3%82%B9%E3%83%88%E3%83%BB%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%82%A5%E3%83%BC%E3%83%AB |

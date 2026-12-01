@@ -25,7 +25,7 @@
 
 ## 玩法
 
-系统从 172 名彩虹社成员（JP / KR / ID 出身）中随机选一位作为答案；单人游戏与多人建房可按分部多选题库，随机匹配固定为完整题库。每次输入选手昵称，系统按 **性别 / 出道日 / 身高 / 年龄 / 关系 / 种族** 六个属性逐项对比：
+系统从 174 名彩虹社成员（JP / KR / ID 出身）中随机选一位作为答案；单人游戏与多人建房可按分部多选题库，随机匹配固定为完整题库。每次输入选手昵称，系统按 **性别 / 出道日 / 身高 / 年龄 / 关系 / 种族** 六个属性逐项对比：
 
 | 反馈 | 含义 |
 | --- | --- |
@@ -51,7 +51,7 @@
 ```bash
 pnpm install
 cp .env.example .env      # 可选，所有变量都有默认值
-pnpm migrate              # 首次必须执行：建表 + 导入 172 名选手
+pnpm migrate              # 首次必须执行：建表 + 导入 174 名选手
 pnpm dev                  # server: 3000，client: 5173
 ```
 
@@ -178,7 +178,9 @@ docker compose up -d          # 首次会自动跑 migrate
 
 ## 选手数据
 
-选手数据集为 172 名彩虹社成员（155 名 JP 出身、6 名 NIJISANJI ID 出身、11 名 NIJISANJI KR 出身），内置于 `server/src/db/seeds/players.json`，字段：
+> 数据从抓取、人工核对、生成种子到上线的完整维护流程见 [`docs/niji/data-workflow.md`](docs/niji/data-workflow.md)。
+
+选手数据集为 174 名彩虹社成员（157 名 JP 出身、6 名 NIJISANJI ID 出身、11 名 NIJISANJI KR 出身），内置于 `server/src/db/seeds/players.json`，字段：
 
 | 字段 | 说明 |
 | --- | --- |
