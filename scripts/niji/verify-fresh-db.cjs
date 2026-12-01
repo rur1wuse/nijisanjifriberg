@@ -8,6 +8,11 @@ const db = knex({
   useNullAsDefault: true,
 });
 
+// 期望选手数直接取自种子文件，避免新增选手后这里的硬编码过期。
+const seedCount = JSON.parse(
+  require('fs').readFileSync('src/db/seeds/players.json', 'utf8')
+).length;
+
 (async () => {
   const expected = [
     'users', 'email_verifications', 'guest_accounts', 'players', 'difficulty_levels',
@@ -41,13 +46,13 @@ const db = knex({
   const ok =
     !missing.length &&
     !stillThere.length &&
-    players === 172 &&
-    enabled === 172 &&
+    players === seedCount &&
+    enabled === seedCount &&
     levels.length === 1 &&
     levels[0] === 'normal' &&
     memberships.length === 1 &&
     String(memberships[0].difficulty_key) === 'normal' &&
-    Number(memberships[0].c) === 172;
+    Number(memberships[0].c) === seedCount;
 
   console.log(ok ? 'FRESH DB OK' : 'FRESH DB PROBLEM');
   await db.destroy();

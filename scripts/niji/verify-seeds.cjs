@@ -7,9 +7,11 @@ const seeds = JSON.parse(fs.readFileSync('src/db/seeds/players.json', 'utf8')).s
   (a, b) => a.nickname.localeCompare(b.nickname)
 );
 
+// 可传 DB 路径，默认与 DB_URL 默认值一致（server/data/nijisanjifriberg.sqlite3）。
+const dbFile = process.argv[2] || './data/nijisanjifriberg.sqlite3';
 const db = knex({
   client: 'better-sqlite3',
-  connection: { filename: './data/csgofriberg.sqlite3' },
+  connection: { filename: dbFile },
   useNullAsDefault: true,
 });
 

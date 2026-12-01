@@ -14,7 +14,9 @@
   python scripts/niji/scrape.py profiles    # 抓档案 (可断点续跑)
   python scripts/niji/scrape.py collabs     # 抓組合
   python scripts/niji/scrape.py debut       # 给档案里出道日不全的补抓直播一览
-  python scripts/niji/scrape.py report      # 生成 docs/niji/data-review.md
+
+汇总生成核对文档由独立脚本 report.py 完成（本文件只负责抓取）:
+  python scripts/niji/report.py             # 生成 docs/niji/data-review.md / collabs.md / roster.md
 
 设计要点:
   - curl_cffi Safari 指纹 (普通 requests 会被 403)
